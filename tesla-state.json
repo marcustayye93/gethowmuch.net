@@ -1,6 +1,6 @@
 {
-  "battery_level": 56,
-  "battery_range_km": 244.4,
+  "battery_level": 60,
+  "battery_range_km": 261.3,
   "charging_state": "Charging",
   "charge_limit_soc": 100,
   "odometer_km": 272.0,
@@ -8,7 +8,7 @@
   "sentry_mode": true,
   "vin": "LRWYHCFJXVC060383",
   "display_name": "Model Y",
-  "updated_at_sgt": "2026-11-29T17:27:12+08:00",
+  "updated_at_sgt": "2026-11-29T17:47:09+08:00",
   "energy_lifetime_kwh": 19.9,
   "energy_week_kwh": 19.9,
   "energy_dads_kwh": 14.3,
